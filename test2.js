@@ -1,47 +1,26 @@
-//JS is dynamically typed language
-// let a=10
-// console.log("a is ",a)
-// console.log("datatype of a is ",typeof a)
 
-// a='hi'
-// console.log("a is ",a)
-// console.log("datatype of a is ",typeof a)
+//Primitive datatypes - number, string, boolean
+let a=10
+let b=true
+let c="hello"
 
-// a=true
-// console.log("a is ",a)
-// console.log("datatype of a is ",typeof a)
-
-
-// let b; //undefined
-// console.log("b is ",b)
-// console.log("datatype of b is",typeof b)
+// Reference/Object types - Array & object
+let arr=[1,2,3]
+let person={
+   pid:100,
+   name:"ravi"
+}
 
 
-// let status1=100
-// let status2="100"
-
-// console.log(status1===status2)
-
-
-// = =  compare values 
-// = = =  strict equality(compare values & datatypes)
-
-// int a=-34; statically typed languages
-// int a;
-
-
-// console.log(process.argv)
+console.log(typeof arr)
+console.log(typeof person)
 
 
 
+//test.c --COMPILE--> test.obj ---EXECUTE-> test.exe
 
-// Function declaration
- function findSum(first,second){
-   
-    let sum=first+second;
-    return sum;
- }
+// Call stack - Stores Function contexts
+// Heap - Dynamic data
 
-//calling code
-let result=findSum(10,20)
-console.log(result)
+// COMPILE - It allocates memory
+// EXECUTE - Values will assigned to variables, function calls
