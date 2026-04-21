@@ -13,7 +13,7 @@ function declarations,array, object, array of objects and iteration of arrays
         Object with primitive & ref values,
         Object operations(Insert,delete & update)
         Array operations(Insert,delete & update)
-        function expression & arrow function,
+        
 
 
 
@@ -31,7 +31,7 @@ function declarations,array, object, array of objects and iteration of arrays
 
 ## assignments of class-3
 Assignment 1: Student Profile System
-
+------------------------------------
     Create an object called student with:
 
                 Primitive values
@@ -48,7 +48,7 @@ Assignment 1: Student Profile System
         Print full student details
 
 Assignment 2: Insert Operation
-
+------------------------------
         Write a program using the below array:
 
         let users = [
@@ -63,7 +63,7 @@ Assignment 2: Insert Operation
 
 
 Assignment 3: Delete Operation
-
+------------------------------
         Write a program using the below array:
 
         let users = [
@@ -80,7 +80,7 @@ Assignment 3: Delete Operation
 
 
 Assignment 4: Update Operation
-
+------------------------------
         Write a program using the below array:
 
         let users = [
@@ -98,9 +98,27 @@ Assignment 4: Update Operation
 Add a new user, remove one user, and update one user in the same program
 
 # Class 4
+        Function expression & arrow function,
         Callbacks
+        Create copies of Primitives & References
         Smart array operations
         Working with real-world data(Array of objects)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Class 5
         Destructuring (Extracting Data Cleanly)

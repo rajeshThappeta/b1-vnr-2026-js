@@ -1,23 +1,12 @@
-//number
-let age=21
-let aggregate=89.7
-
-//string
-let nameOfUser='Ravi'
-let productName="TV"
-
-//boolean
-let isPassed=true
-
-//array
-let marks=[90,98,78,76]
-let subjects=['html','react','angular']
-
-//object
-let employee={
-    pid:100,
-    name:"ravi",
-    age:32
+function test(x){
+   let result=x(10,20)
+   console.log(result)
 }
 
-let student=null
+
+//sending an data/action as arg
+test(function(a,b){
+    return a+b
+})
+
+//Callback is a function that send as arg to another function
