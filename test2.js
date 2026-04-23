@@ -24,3 +24,4 @@ console.log(typeof person)
 
 // COMPILE - It allocates memory
 // EXECUTE - Values will assigned to variables, function calls
+

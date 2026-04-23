@@ -1,6 +1,6 @@
 //Test data
 
-const orderAmounts = [250, 1200, 499, 800, 1500];
+const orderAmounts = [250, 1200,500, 50,800, 1500];
 
 const students = [
   { name: "Bhanu", marks: 28, subject: "Math" },
@@ -9,6 +9,102 @@ const students = [
   { name: "Sneha", marks: 32, subject: "Math" },
   { name: "Arjun", marks: 90, subject: "Science" },
 ];
+
+
+
+//find()
+  // find the order amount  700
+  let checkOrder=orderAmounts.find(element=>element===250)
+
+  if(checkOrder===undefined){
+    console.log("Order 700 is not available")
+  }else{
+    console.log(checkOrder)
+  }
+
+  //find student who got marks 32
+  let std=students.find(stdObj=>stdObj.marks===123)
+  console.log(std)
+
+
+  //findIndex()
+   let checkOrder=orderAmounts.findIndex(element=>element===250)
+
+
+   // find() returns element if it found, otherwise returns undefined
+   // findIndex() returns index of element if it found, otherwise returns -1
+
+
+//reduce()
+
+// Find total marks of all students
+  let totalMarks=students.reduce((total,stdObj)=>total+stdObj.marks,0)
+    //                              0             0+ 28
+    //                              28            28+76
+    //     
+    
+    console.log("Total marks :",totalMarks)
+// Find average marks of class
+  let average=totalMarks/students.length  
+
+
+
+
+
+
+
+// Find the sum of orders
+let sumOfOrders=orderAmounts.reduce((sum,order)=>sum+order)
+console.log("Sum of orders :",sumOfOrders)
+
+// FInd the smallest order amount
+//[250, 1200,500, 50,800, 1500]
+let smallestOrder=orderAmounts.reduce((small,order)=>small<order?small:order)
+          //                            250   1200       250
+          //                            250    500       250
+          //                            250    50         50
+          //                            50     800        50
+          //                            50     1500      50
+          //                            50    
+console.log("Small order :",smallestOrder)
+
+// Find the big order amount
+let biggestOrder=orderAmounts.reduce((big,order)=>big>order?big:order)
+console.log("Biggest order :",biggestOrder)
+
+
+
+
+
+
+
+
+
+
+
+ 
+  let test=[100,30,50,20]
+
+  let sum=test.reduce((accumulator,element)=>accumulator+element)
+               //          100        30         100+30=130  
+               //          130        50         130+50=180
+               //          180        20         180+20=200
+               //`         200
+        //console.log(sum)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -57,7 +153,7 @@ let names=students.map(stdObj=>stdObj.name)
 let newStudents=students.map(stdObj=>{
   return {...stdObj,marks:stdObj.marks+5}
 })
-console.log(newStudents)
+//console.log(newStudents)
 
 
 
@@ -66,7 +162,4 @@ console.log(newStudents)
 
 
 
-//REDUCE
-//Find total marks of all students
 
-//Find average marks of class

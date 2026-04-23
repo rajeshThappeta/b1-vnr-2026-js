@@ -126,6 +126,61 @@ Add a new user, remove one user, and update one user in the same program
         Shallow Copy vs Reference (CRITICAL CONCEPT)
         Immutability Mindset (Very Important for MERN)
         Error handling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Assignments:
+                1. Assignment: Shallow vs Deep Copy
+                        const order = {
+                                orderId: 101,
+                                customer: "Ravi",
+                                address: {
+                                city: "Hyderabad",
+                                pincode: 500085
+                                },
+                                items: ["Shoes", "T-shirt"]
+                                };
+                        a.Task 1 - Create a shallow copy and update city
+                        b.Task 2 - Create a Deep copy and update city
+                        c. Note down your observations
+
+                2. Assignment: Destructuring
+                        const student = {
+                                name: "Anita",
+                                marks: {
+                                math: 80,
+                                science: 75
+                                },
+                                skills: ["JS", "React", "Node"]
+                                };
+                        Task: Extract name, marks, first skill & second skill
+
+                3. Assignment: Function with Rest Parameter
+                        Create a function calculate total price which can receive any no of price values.Add 18% GST on total price. Price the total price with GST and without GST
+
+
+
 # Class 6
         default params
         optional chaining
