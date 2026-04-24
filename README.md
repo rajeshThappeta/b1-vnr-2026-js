@@ -121,11 +121,10 @@ Add a new user, remove one user, and update one user in the same program
 
 
 # Class 5
-        Destructuring (Extracting Data Cleanly)
-        Rest & Spread Operators (Flexible Data Handling)
+        Destructuring (Extracting Data Cleanly)  
         Shallow Copy vs Reference (CRITICAL CONCEPT)
         Immutability Mindset (Very Important for MERN)
-        Error handling
+        
 
 
 
@@ -182,6 +181,8 @@ Add a new user, remove one user, and update one user in the same program
 
 
 # Class 6
+        Error handling
+        Rest & Spread Operators (Flexible Data Handling)
         default params
         optional chaining
         nullish coalescing
