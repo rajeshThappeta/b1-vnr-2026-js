@@ -6,7 +6,7 @@ Basic purpose of an application, storing data, flow control, food ordering app
 
 function declarations,array, object, array of objects and iteration of arrays
 
-# class-3:(upcoming)
+# class-3:
 
         Improvement of food ordering app with array of users,
         execution context, call stack & heap,
@@ -181,12 +181,40 @@ Add a new user, remove one user, and update one user in the same program
 
 
 # Class 6
+        Object utility methods
+        Closures
         Error handling
-        Rest & Spread Operators (Flexible Data Handling)
-        default params
+        Rest & default parameter (Flexible Data Handling)
         optional chaining
         nullish coalescing
         simple error handling mindset
 
-# Class 7 & 8
-        Async JS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Class 7, 8 & 9(Async JS)
+        About JS run time environment
+
+        Demo of synchronous blocking code
+
+        Demo of asynchronous behaviour with setTimeout
+        
+        Intro to Promises by comparing callbacks of timer function which do not return result & cant deal success/failure of its operation
+
+        Promises
+        
