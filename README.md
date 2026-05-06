@@ -218,3 +218,8 @@ Add a new user, remove one user, and update one user in the same program
 
         Promises
         
+        Making API req
+        async & await
+        Template literal
+        Class
+        Closure
