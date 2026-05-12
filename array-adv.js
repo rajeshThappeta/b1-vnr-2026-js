@@ -47,12 +47,6 @@ const students = [
 // Find average marks of class
   let average=totalMarks/students.length  
 
-
-
-
-
-
-
 // Find the sum of orders
 let sumOfOrders=orderAmounts.reduce((sum,order)=>sum+order)
 console.log("Sum of orders :",sumOfOrders)
@@ -127,6 +121,9 @@ let mathStudents=students.filter(stdObj=>stdObj.subject==='Math')
 
 
 
+
+
+
 //MAP(Read values or change value)
 // Give Rs 100 discount on each order
 let discountOrders=orderAmounts.map(v=>v-100)
@@ -142,8 +139,6 @@ let limitedDiscount=orderAmounts.map(v=>{
 })
 
 //console.log(limitedDiscount)
-
-
 
 //Get only student names  ---> ['ravi',......]
 let names=students.map(stdObj=>stdObj.name)
